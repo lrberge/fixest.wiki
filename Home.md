@@ -5,11 +5,11 @@ As of the time of writing of this vignette, `fixest` is the fastest method to pe
 
 Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in Figure 1 and Figure 2. Package `fixest` is consistently faster in all situations.
 
-![Figure 1: Benchmarking for OLS.](figures/benchmark_gaussian.png){width=100%}
+![Figure 1: Benchmarking for OLS.](figures/benchmark_gaussian.png)
 
-![Figure 2: Benchmarking for Poisson.](figures/benchmark_poisson.png){width=100%}
+![Figure 2: Benchmarking for Poisson.](figures/benchmark_poisson.png)
 
-![Figure 3: Benchmarking for Negative Binomial.](figures/benchmark_negbin.png){width=100%}
+![Figure 3: Benchmarking for Negative Binomial.](figures/benchmark_negbin.png)
 
 ![Figure 4: Benchmarking for Logit.](figures/benchmark_logit.png)
 
@@ -18,7 +18,7 @@ Here is a comparison of the performance of `fixest` functions to other state of 
 The benchmarking was performed as follows: In the OLS context, we estimate the following equation:
 
 <!-- $$y_{ijk} = \alpha_i + \beta_j + \gamma_k + \delta x_{ijk} + \epsilon_{ijk}$$ -->
-![](figures/equation.PNG | width=70)
+![](figures/equation.PNG)
  
 The same functional form (one variable, three fixed-effects) is estimated for the Poisson, the Negative Binomial and the Logit cases (with ad hoc modifications to fit each model). See Berge (2018) for more details on the setup.
 
