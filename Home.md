@@ -33,6 +33,8 @@ The alternative methods used for comparison are:
 
 All the aforementioned packages were downloaded in July 2019. 
 
+## Acknowledgements
+
 Of course the development of `fixest` has been inspired and pushed forward by (almost all) these (great) packages and I am deeply indebted to their authors. Although `fixest` contains many features, some are still uncovered and you should definitely have a look at these packages. 
 
 
