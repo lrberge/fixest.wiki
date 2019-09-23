@@ -1,15 +1,15 @@
-The `fixest` package offers a family of functions to perform estimations with multiple fixed-effects in both an OLS and a GLM context. Please refer to the [introduction](fixest_walkthrough.html) for a walk-through.
-As of the time of writing of this vignette, `fixest` is the fastest method to perform fixed-effects estimation, often by orders of magnitude. See below for a benchmarking of common estimation models with alternative software. 
+The `fixest` package offers a family of functions to perform estimations with multiple fixed-effects in both an OLS and a GLM context. Please refer to the [introduction](https://cran.r-project.org/web/packages/fixest/vignettes/fixest_walkthrough.html) for a walk-through.
+As of the time of writing of this page (July 2019), `fixest` is the fastest method to perform fixed-effects estimations, often by orders of magnitude. See below for a benchmarking of common estimation models with alternative software. 
 
 ## Benchmarking
 
-Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in Figure 1 and Figure 2. Package `fixest` is consistently faster in all situations.
+Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations.
 
-![Figure 1: Benchmarking for OLS.](figures/benchmark_gaussian.png){width=100%}
+![Figure 1: Benchmarking for OLS.](figures/benchmark_gaussian.png)
 
-![Figure 2: Benchmarking for Poisson.](figures/benchmark_poisson.png){width=100%}
+![Figure 2: Benchmarking for Poisson.](figures/benchmark_poisson.png)
 
-![Figure 3: Benchmarking for Negative Binomial.](figures/benchmark_negbin.png){width=100%}
+![Figure 3: Benchmarking for Negative Binomial.](figures/benchmark_negbin.png)
 
 ![Figure 4: Benchmarking for Logit.](figures/benchmark_logit.png)
 
@@ -18,7 +18,7 @@ Here is a comparison of the performance of `fixest` functions to other state of 
 The benchmarking was performed as follows: In the OLS context, we estimate the following equation:
 
 <!-- $$y_{ijk} = \alpha_i + \beta_j + \gamma_k + \delta x_{ijk} + \epsilon_{ijk}$$ -->
-![](figures/equation.PNG | width=70)
+![](figures/equation.PNG)
  
 The same functional form (one variable, three fixed-effects) is estimated for the Poisson, the Negative Binomial and the Logit cases (with ad hoc modifications to fit each model). See Berge (2018) for more details on the setup.
 
@@ -33,7 +33,9 @@ The alternative methods used for comparison are:
 
 All the aforementioned packages were downloaded in July 2019. 
 
-Of course the development of `fixest` has been inspired and pushed forward by (almost all) these (great) packages and I am deeply indebted to their authors. Although `fixest` contains many features, some are still uncovered and you should definitely have a look at these packages. 
+## Acknowledgements
+
+Of course the development of `fixest` has been inspired and pushed forward by (almost all) these (great) packages used in the benchmarking and I am deeply indebted to their authors. Although `fixest` contains many features, some are still uncovered and you should definitely have a look at these packages. 
 
 
 
