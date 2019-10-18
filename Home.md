@@ -3,7 +3,7 @@ As of the time of writing of this page (July 2019), `fixest` is the fastest meth
 
 ## Benchmarking
 
-Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations.
+Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations. (PDF version [here](https://drive.google.com/file/d/1SgqKxRvylIKVZf3F7mM4VbsBgGnU757L/view?usp=sharing).)
 
 ![Figure 1: Benchmarking for OLS.](figures/benchmark_gaussian.png)
 
@@ -32,6 +32,8 @@ The alternative methods used for comparison are:
 * Logit: glmmboot (R: package glmmML), feglm (R: package alpaca) and logit (Stata)
 
 All the aforementioned packages were downloaded in July 2019. 
+
+The code and data for the benchmarking can be found [in this folder](https://drive.google.com/drive/folders/1-1M_vLGduByk5P3qHl7AMBBl85RzHpv7?usp=sharing).
 
 ## Acknowledgements
 
