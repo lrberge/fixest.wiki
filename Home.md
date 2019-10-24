@@ -1,3 +1,5 @@
+<a href="https://cran.r-project.org/web/checks/check_results_fixest.html"><img src="https://cranchecks.info/badges/flavor/release/fixest"></a> <a href="https://www.rdocumentation.org/trends"> <img src="https://cranlogs.r-pkg.org/badges/fixest"> </a>
+
 The `fixest` package offers a family of functions to perform estimations with multiple fixed-effects in both an OLS and a GLM context. Please refer to the [introduction](https://cran.r-project.org/web/packages/fixest/vignettes/fixest_walkthrough.html) for a walk-through.
 As of the time of writing of this page (July 2019), `fixest` is the fastest method to perform fixed-effects estimations, often by orders of magnitude. See below for a benchmarking of common estimation models with alternative software. 
 
