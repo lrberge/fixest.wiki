@@ -1,5 +1,5 @@
-<a href="https://cran.r-project.org/web/checks/check_results_fixest.html"><img src="https://cranchecks.info/badges/flavor/release/fixest" alt="CRAN status"></a> 
-<a href="https://cran.r-project.org/web/packages/fixest/index.html"><img src="http://www.r-pkg.org/badges/version/fixest" alt="Version"> </a>  
+<a href="https://cran.r-project.org/web/checks/check_results_fixest.html"><img src="https://cranchecks.info/badges/flavor/release/fixest" alt="CRAN status"></a>
+<a href="https://cran.r-project.org/web/packages/fixest/index.html"><img src="http://www.r-pkg.org/badges/version/fixest" alt="Version"> </a>
 <a href="https://www.rdocumentation.org/trends"> <img src="https://cranlogs.r-pkg.org/badges/fixest" alt = "Downloads"> </a>
 
 The `fixest` package offers a family of functions to perform estimations with multiple fixed-effects in both an OLS and a GLM context. Please refer to the [introduction](https://cran.r-project.org/web/packages/fixest/vignettes/fixest_walkthrough.html) for a walk-through.
