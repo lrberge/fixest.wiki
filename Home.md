@@ -1,9 +1,13 @@
+<a href="https://cran.r-project.org/web/checks/check_results_fixest.html"><img src="https://cranchecks.info/badges/flavor/release/fixest" alt="CRAN status"></a>
+<a href="https://cran.r-project.org/web/packages/fixest/index.html"><img src="http://www.r-pkg.org/badges/version/fixest" alt="Version"> </a>
+<a href="https://www.rdocumentation.org/trends"> <img src="https://cranlogs.r-pkg.org/badges/fixest" alt = "Downloads"> </a>
+
 The `fixest` package offers a family of functions to perform estimations with multiple fixed-effects in both an OLS and a GLM context. Please refer to the [introduction](https://cran.r-project.org/web/packages/fixest/vignettes/fixest_walkthrough.html) for a walk-through.
 As of the time of writing of this page (July 2019), `fixest` is the fastest method to perform fixed-effects estimations, often by orders of magnitude. See below for a benchmarking of common estimation models with alternative software. 
 
 ## Benchmarking
 
-Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations.
+Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations. (PDF version [here](https://drive.google.com/file/d/1SgqKxRvylIKVZf3F7mM4VbsBgGnU757L/view?usp=sharing).)
 
 ![Figure 1: Benchmarking for OLS.](figures/benchmark_gaussian.png)
 
@@ -32,6 +36,8 @@ The alternative methods used for comparison are:
 * Logit: glmmboot (R: package glmmML), feglm (R: package alpaca) and logit (Stata)
 
 All the aforementioned packages were downloaded in July 2019. 
+
+The code and data for the benchmarking can be found [in this folder](https://drive.google.com/drive/folders/1-1M_vLGduByk5P3qHl7AMBBl85RzHpv7?usp=sharing).
 
 ## Acknowledgements
 
