@@ -7,7 +7,7 @@ As of the time of writing of this page (July 2019), `fixest` is the fastest meth
 
 ## Benchmarking
 
-Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations. (PDF version [here](https://drive.google.com/file/d/1SgqKxRvylIKVZf3F7mM4VbsBgGnU757L/view?usp=sharing).)
+Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations. (PDF version [here](figures/Benchmark -- ALL.pdf).)
 
 ![Figure 1: Benchmarking for OLS.](figures/benchmark_gaussian.png)
 
@@ -30,12 +30,12 @@ Each estimation is replicated 10 times and the average computing time is reporte
 
 The alternative methods used for comparison are:
 
-* OLS: felm (R: package lfe), plm (R: package plm), reghdfe (Stata) and a2reg (Stata)
+* OLS: felm (R: package lfe), reghdfe (Stata) and FixedEffectModels (Julia)
 * Poisson: glmmboot (R: package glmmML), feglm (R: package alpaca), xtpoisson (Stata), ppmlhdfe (Stata) and poi2hdfe (Stata)
 * Negative Binomial: glm.nb (R: package MASS) and nbreg (Stata)
 * Logit: glmmboot (R: package glmmML), feglm (R: package alpaca) and logit (Stata)
 
-All the aforementioned packages were downloaded in July 2019. 
+All the aforementioned packages were downloaded between July and November 2019. 
 
 The code and data for the benchmarking can be found [in this folder](https://drive.google.com/drive/folders/1-1M_vLGduByk5P3qHl7AMBBl85RzHpv7?usp=sharing).
 
