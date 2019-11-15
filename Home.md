@@ -30,10 +30,10 @@ Each estimation is replicated 10 times and the average computing time is reporte
 
 The alternative methods used for comparison are:
 
-* OLS: felm (R: package lfe), reghdfe (Stata) and FixedEffectModels (Julia)
-* Poisson: glmmboot (R: package glmmML), feglm (R: package alpaca), xtpoisson (Stata), ppmlhdfe (Stata) and poi2hdfe (Stata)
+* OLS: felm (R: package [lfe](https://github.com/sgaure/lfe)), [reghdfe](https://github.com/sergiocorreia/reghdfe) (Stata) and [FixedEffectModels](https://github.com/FixedEffects/FixedEffectModels.jl) (Julia)
+* Poisson: glmmboot (R: package [glmmML](https://cran.r-project.org/package=glmmML)), feglm (R: package [alpaca](https://github.com/amrei-stammann/alpaca)), xtpoisson (Stata), [ppmlhdfe](https://github.com/sergiocorreia/ppmlhdfe) (Stata) and poi2hdfe (Stata)
 * Negative Binomial: glm.nb (R: package MASS) and nbreg (Stata)
-* Logit: glmmboot (R: package glmmML), feglm (R: package alpaca) and logit (Stata)
+* Logit: glmmboot (R: package [glmmML](https://cran.r-project.org/package=glmmML)), feglm (R: package [alpaca](https://github.com/amrei-stammann/alpaca)) and logit (Stata)
 
 All the aforementioned packages were downloaded between July and November 2019. 
 
