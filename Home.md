@@ -7,7 +7,7 @@ As of the time of writing of this page (July 2019), `fixest` is the fastest meth
 
 ## Benchmarking
 
-Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations. (PDF version [here](figures/Benchmark.pdf).)
+Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations. (PDF version [here](pdf/benchmark_all.pdf).)
 
 ![Figure 1: Benchmarking for OLS.](figures/benchmark_gaussian.png)
 
