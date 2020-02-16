@@ -12,19 +12,13 @@ Here is a comparison of the performance of `fixest` functions to other state of 
 
 <img alt="Figure 1: Benchmarking for OLS." src="https://github.com/lrberge/fixest/blob/master/BENCHMARK/images/benchmark_gaussian.png">
 
-![Figure 1: Benchmarking for OLS.](figures/benchmark_gaussian.png)
+<img alt="Figure 1 bis: Benchmarking for OLS, difficult case." src="https://github.com/lrberge/fixest/blob/master/BENCHMARK/images/benchmark_difficult.png">
 
 <img alt="Figure 2: Benchmarking for Poisson." src="https://github.com/lrberge/fixest/blob/master/BENCHMARK/images/benchmark_poisson.png">
 
-![Figure 2: Benchmarking for Poisson.](figures/benchmark_poisson.png)
-
 <img alt="Figure 3: Benchmarking for Negative Binomial." src="https://github.com/lrberge/fixest/blob/master/BENCHMARK/images/benchmark_negbin.png">
 
-![Figure 3: Benchmarking for Negative Binomial.](figures/benchmark_negbin.png)
-
 <img alt="Figure 4: Benchmarking for Logit." src="https://github.com/lrberge/fixest/blob/master/BENCHMARK/images/benchmark_logit.png">
-
-![Figure 4: Benchmarking for Logit.](figures/benchmark_logit.png)
 
 ### Setup
 
@@ -35,6 +29,8 @@ The benchmarking was performed as follows: In the OLS context, we estimate the f
  
 The same functional form (one variable, three fixed-effects) is estimated for the Poisson, the Negative Binomial and the Logit cases (with ad hoc modifications to fit each model). See Berge (2018) for more details on the setup.
 
+For the "difficult" benchmark, the data is generated in a way that makes the convergence of the fixed-effects slow. The phenomenon of slow convergence is frequent for real micro-level data sets involving employee and firm fixed-effects for instance.
+
 Each estimation is replicated 10 times and the average computing time is reported in the figures. 
 
 The alternative methods used for comparison are:
@@ -44,7 +40,7 @@ The alternative methods used for comparison are:
 * Negative Binomial: glm.nb (R: package MASS) and nbreg (Stata)
 * Logit: glmmboot (R: package [glmmML](https://cran.r-project.org/package=glmmML)), feglm (R: package [alpaca](https://github.com/amrei-stammann/alpaca)) and logit (Stata)
 
-All the aforementioned packages were updated at the benchmarking date: 18 November 2019. 
+All the aforementioned packages were updated at the benchmarking date: February 2020. 
 
 The code and data for the benchmarking can be found [in this folder](https://drive.google.com/drive/folders/1-1M_vLGduByk5P3qHl7AMBBl85RzHpv7?usp=sharing).
 
