@@ -1,14 +1,14 @@
 <a href="https://cran.r-project.org/web/checks/check_results_fixest.html"><img src="https://cranchecks.info/badges/flavor/release/fixest" alt="CRAN status"></a>
 <a href="https://cran.r-project.org/web/packages/fixest/index.html"><img src="http://www.r-pkg.org/badges/version/fixest" alt="Version"> </a>
-<a href="https://www.rdocumentation.org/trends"> <img src="https://cranlogs.r-pkg.org/badges/fixest" alt = "Downloads"> </a>
+<a href="https://ipub.com/dev-corner/apps/r-package-downloads/"> <img src="https://cranlogs.r-pkg.org/badges/fixest" alt = "Downloads"> </a>
 
 The `fixest` package offers a family of functions to perform estimations with multiple fixed-effects in both an OLS and a GLM context. Please refer to the [introduction](https://cran.r-project.org/web/packages/fixest/vignettes/fixest_walkthrough.html) for a walk-through.
 
-As of the time of writing of this page (February 2020), `fixest` is the fastest method to perform fixed-effects estimations, often by orders of magnitude. See below for a benchmarking of common estimation models with alternative software. 
+As of the time of writing of this page (February 2020), `fixest` is the fastest method to perform fixed-effects estimations, often by orders of magnitude. See below for a benchmarking of common estimation models with the fastest alternative software. 
 
 ## Benchmarking
 
-Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations. (PDF version [here](pdf/benchmark_all.pdf).)
+Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations. (PDF version [here](https://drive.google.com/file/d/1cFFn0spwRbMYXVHkd4HZroCVMmQa1O2t/view?usp=sharing).)
 
 ![Figure 1: Benchmarking for OLS.](figures/benchmark_gaussian.png)
 
@@ -32,11 +32,11 @@ Each estimation is replicated 10 times and the average computing time is reporte
 The alternative methods used for comparison are:
 
 * OLS: felm (R: package [lfe](https://github.com/sgaure/lfe)), [reghdfe](https://github.com/sergiocorreia/reghdfe) (Stata) and [FixedEffectModels](https://github.com/FixedEffects/FixedEffectModels.jl) (Julia)
-* Poisson: glmmboot (R: package [glmmML](https://cran.r-project.org/package=glmmML)), feglm (R: package [alpaca](https://github.com/amrei-stammann/alpaca)), xtpoisson (Stata), [ppmlhdfe](https://github.com/sergiocorreia/ppmlhdfe) (Stata) and poi2hdfe (Stata)
+* Poisson: glmmboot (R: package [glmmML](https://cran.r-project.org/package=glmmML)), feglm (R: package [alpaca](https://github.com/amrei-stammann/alpaca)) and [ppmlhdfe](https://github.com/sergiocorreia/ppmlhdfe) (Stata)
 * Negative Binomial: glm.nb (R: package MASS) and nbreg (Stata)
 * Logit: glmmboot (R: package [glmmML](https://cran.r-project.org/package=glmmML)), feglm (R: package [alpaca](https://github.com/amrei-stammann/alpaca)) and logit (Stata)
 
-All the aforementioned packages were downloaded between July and November 2019. 
+All the aforementioned packages were updated at the benchmarking date: 18 November 2019. 
 
 The code and data for the benchmarking can be found [in this folder](https://drive.google.com/drive/folders/1-1M_vLGduByk5P3qHl7AMBBl85RzHpv7?usp=sharing).
 
