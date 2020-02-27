@@ -8,7 +8,7 @@ At the time of writing of this page (February 2020), `fixest` is the fastest met
 
 ## Benchmarking
 
-Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the four figures below. Package `fixest` (black lines) is consistently faster in all situations.
+Here is a comparison of the performance of `fixest` functions to other state of the art methods to perform estimations with multiple fixed-effects. The results are reported in the five figures below. Package `fixest` (black lines) is consistently faster in all situations.
 
 <img alt="Figure 1: Benchmarking for OLS." src="https://github.com/lrberge/fixest/blob/master/BENCHMARK/images/benchmark_gaussian.png">
 
